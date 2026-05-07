@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel Phone Pop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Pixel Phone Pop game">
+    <section class="hud" aria-label="Score board">
+      <div>
+        <span class="hud-label">vibe</span>
+        <strong id="score">0</strong>
+      </div>
+      <button id="muteBtn" class="icon-button" type="button" aria-label="Toggle sounds" title="Toggle sounds">S</button>
+    </section>
+
+    <section class="phone" aria-label="Cute pixel phone">
+      <div class="speaker"></div>
+      <div class="screen">
+        <div class="status-bar">
+          <span id="clock">9:41</span>
+          <span class="signal">|||</span>
+        </div>
+
+        <div class="home-banner">
+          <span>social phone</span>
+          <div class="speech" id="speech">choose an app</div>
+        </div>
+
+        <div class="apps" id="apps">
+          <button class="app youtube" type="button" data-app="youtube" aria-label="Open YouTube">
+            <span class="app-glyph">YT</span>
+            <span>YouTube</span>
+          </button>
+          <button class="app messages" type="button" data-app="messages" aria-label="Open Messages">
+            <span class="app-glyph">DM</span>
+            <span>Messages</span>
+          </button>
+          <button class="app tiktok" type="button" data-app="tiktok" aria-label="Open TikTok">
+            <span class="app-glyph">TK</span>
+            <span>TikTok</span>
+          </button>
+          <button class="app snapchat" type="button" data-app="snapchat" aria-label="Open Snapchat">
+            <span class="app-glyph">SC</span>
+            <span>Snapchat</span>
+          </button>
+          <button class="app facetime" type="button" data-app="facetime" aria-label="Open FaceTime">
+            <span class="app-glyph">FT</span>
+            <span>FaceTime</span>
+          </button>
+          <button class="app google" type="button" data-app="google" aria-label="Open Google">
+            <span class="app-glyph">G</span>
+            <span>Google</span>
+          </button>
+          <button class="app notes" type="button" data-app="notes" aria-label="Open Notes">
+            <span class="app-glyph">NO</span>
+            <span>Notes</span>
+          </button>
+          <button class="app photos" type="button" data-app="photos" aria-label="Open Photos">
+            <span class="app-glyph">PH</span>
+            <span>Photos</span>
+          </button>
+          <button class="app settings" type="button" data-app="settings" aria-label="Open Settings">
+            <span class="app-glyph">ST</span>
+            <span>Settings</span>
+          </button>
+        </div>
+
+        <div class="dock">
+          <button id="homeBtn" type="button">home</button>
+          <button id="sparkleBtn" type="button">sparkle</button>
+        </div>
+
+        <div class="mini-game hidden" id="miniGame" aria-live="polite">
+          <div class="mini-top">
+            <strong id="miniTitle">App</strong>
+            <button id="closeMini" class="icon-button" type="button" aria-label="Close app" title="Close app">x</button>
+          </div>
+          <div id="miniBody" class="mini-body"></div>
+        </div>
+      </div>
+      <div class="home-dot"></div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
